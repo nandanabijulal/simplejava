@@ -1,8 +1,6 @@
-FROM java
+FROM eclipse-temurin:21-jdk
 
 WORKDIR /app
-
-RUN pip install numpy
 
 COPY . .
 
