@@ -1,0 +1,9 @@
+FROM java
+
+WORKDIR /app
+
+RUN pip install numpy
+
+COPY . .
+
+CMD ["java", "main.java"]
